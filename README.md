@@ -1,6 +1,6 @@
 # π-Sched: Multi-Agent Workflow Scheduling
 
-This release contains the three method stages of π-Sched, a framework for scheduling natural-language agent tasks while preserving dependencies and minimizing execution latency.
+This release contains the three method stages of π-Sched, a framework for scheduling natural-language agent tasks while preserving data dependencies and minimizing estimated execution latency.
 
 ## Contents
 
